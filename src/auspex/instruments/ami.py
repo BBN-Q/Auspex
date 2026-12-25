@@ -37,7 +37,7 @@ class AMI430(SCPIInstrument):
     current_min    = FloatCommand(get_string="SUPPly:CURRent:MINimum?") # Minimum supply current
     current_max    = FloatCommand(get_string="SUPPly:CURRent:MAXimum?") # Maximum supply current
     current_limit  = FloatCommand(set_string="CONFigure:CURRent:LIMit {:f}", get_string="CURRent:LIMit?") # Maximum magnitude of current (A)
-    current_rating = FloatCommand(set_string="CONFigure:CURRent:RATING {f}", get_string="CURRent:RATING?") # Magnet current rating (A)
+    current_rating = FloatCommand(set_string="CONFigure:CURRent:RATING {:f}", get_string="CURRent:RATING?") # Magnet current rating (A)
     stability      = FloatCommand(set_string="CONFigure:STABility {:f}", get_string="STABility?", value_range=(0,100)) # Stability setting in percent
     coil_const     = FloatCommand(set_string="CONFigure:COILconst {:f}",get_string="COILconst?") # Field-to-current ratio (kG/A or T/A)
 

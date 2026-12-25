@@ -99,6 +99,6 @@ class KernelIntegrator(Filter):
         filtered = np.inner(np.reshape(data, (-1, len(self.aligned_kernel))), self.aligned_kernel)
         if self.post_int_op:
             filtered = self.post_int_op(filtered)
-        # push to ouptut connectors
+        # push to output connectors
         for os in self.source.output_streams:
             os.push(filtered)

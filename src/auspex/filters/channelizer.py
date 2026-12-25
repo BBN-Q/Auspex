@@ -281,7 +281,7 @@ class Channelizer(Filter):
             # recover gain from selecting single sideband
             filtered *= 2
 
-            # push to ouptut connectors
+            # push to output connectors
             for os in self.source.output_streams:
                 os.push(filtered)
 
