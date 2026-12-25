@@ -135,7 +135,7 @@ class ParameterGroup(Parameter):
 
         self.parameters = params
         self._value   = [param.value for param in params]
-        self.default  = [param.defaul for param in params]
+        self.default  = [param.default for param in params]
         self.method   = [param.method for param in params]
 
         units = '('

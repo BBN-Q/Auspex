@@ -38,7 +38,7 @@ class ElementwiseFilter(Filter):
         pass
 
     def unit(self, base_unit):
-        """Must be overridden accoriding the desired mathematical function
+        """Must be overridden according to the desired mathematical function
         e.g. return base_unit + "^{}".format(len(self.sink.input_streams))"""
         pass
 
